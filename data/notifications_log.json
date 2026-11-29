@@ -1034,6 +1034,18 @@
       "index": "Crypto Fear and Greed Index",
       "value": 10,
       "rating": "extreme_fear"
+    },
+    {
+      "timestamp": "2026-11-29T05:10:08.762358+00:00",
+      "index": "CNN Fear and Greed Index",
+      "value": 24.8857142857143,
+      "rating": "extreme fear"
+    },
+    {
+      "timestamp": "2026-11-29T05:10:09.670459+00:00",
+      "index": "Crypto Fear and Greed Index",
+      "value": 11,
+      "rating": "extreme_fear"
     }
   ]
 }
