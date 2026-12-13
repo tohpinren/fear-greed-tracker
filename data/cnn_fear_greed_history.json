@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-13T03:45:56.405811+00:00",
+  "last_updated": "2026-12-13T20:46:32.898817+00:00",
   "history": [
-    {
-      "timestamp": "2026-03-13T00:00:00+00:00",
-      "value": 21.2857142857143,
-      "rating": "extreme fear",
-      "notified": false
-    },
     {
       "timestamp": "2026-03-13T12:31:01+00:00",
       "value": 20.924773960217,
@@ -6000,7 +5994,13 @@
       "value": 24.4571428571429,
       "rating": "extreme fear",
       "notified": false
+    },
+    {
+      "timestamp": "2026-12-11T23:59:50+00:00",
+      "value": 24.4571428571429,
+      "rating": "extreme fear",
+      "notified": false
     }
   ],
-  "last_notification": "2026-12-12T09:03:43.236512+00:00"
+  "last_notification": "2026-12-13T20:46:33.954175+00:00"
 }
