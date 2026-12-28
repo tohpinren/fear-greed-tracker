@@ -1,12 +1,6 @@
 {
-  "last_updated": "2026-12-27T21:48:45.434970+00:00",
+  "last_updated": "2026-12-28T04:23:40.424124+00:00",
   "history": [
-    {
-      "timestamp": "2026-03-23T00:00:00+00:00",
-      "value": 8,
-      "rating": "extreme_fear",
-      "notified": false
-    },
     {
       "timestamp": "2026-03-23T00:00:00+00:00",
       "value": 8,
@@ -5998,6 +5992,12 @@
     {
       "timestamp": "2026-12-27T00:00:00+00:00",
       "value": 16,
+      "rating": "extreme_fear",
+      "notified": false
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00+00:00",
+      "value": 13,
       "rating": "extreme_fear",
       "notified": false
     }
