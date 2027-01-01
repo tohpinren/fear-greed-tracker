@@ -1238,6 +1238,12 @@
       "index": "Crypto Fear and Greed Index",
       "value": 19,
       "rating": "extreme_fear"
+    },
+    {
+      "timestamp": "2027-01-01T05:00:45.739389+00:00",
+      "index": "Crypto Fear and Greed Index",
+      "value": 19,
+      "rating": "extreme_fear"
     }
   ]
 }
